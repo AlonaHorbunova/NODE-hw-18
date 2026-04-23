@@ -1,5 +1,5 @@
 {
-  "name": "node-hw-17",
+  "name": "node-hw-18",
   "version": "1.0.0",
   "main": "index.js",
   "scripts": {
@@ -13,6 +13,7 @@
   "description": "",
   "devDependencies": {
     "ts-node": "^10.9.2",
+    "tsx": "^4.21.0",
     "typescript": "^6.0.3"
   }
 }
